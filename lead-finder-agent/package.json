@@ -1,0 +1,21 @@
+{
+  "name": "lead-finder-agent",
+  "version": "1.0.0",
+  "description": "An autonomous lead-generation agent that discovers local businesses via Google Places API, audits their web presence, scores sales opportunity, and drafts personalized outreach messages.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["agent", "lead-generation", "google-places", "automation"],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
